@@ -21,4 +21,4 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: harryzcy/github-actions/.github/workflows/release-drafter.yml@e6b2ef65522dd2e031b599ac384d49b7308f6470 # main
+    uses: harryzcy/github-actions/.github/workflows/release-drafter.yml@3b16488af9e2dafb70f893a70396a81d9af61f6a # main
